@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-26T10:17:16Z",
+  "checked_at": "2026-12-26T19:28:21Z",
   "results": [
     {
       "id": "pretendard",
@@ -29,7 +29,7 @@
     {
       "id": "gmarket-sans",
       "status": "ok",
-      "change": "same"
+      "change": "CHANGED"
     },
     {
       "id": "cafe24",
