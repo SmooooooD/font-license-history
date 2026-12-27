@@ -1,9 +1,9 @@
 {
-  "checked_at": "2026-12-26T19:28:21Z",
+  "checked_at": "2026-12-27T10:29:48Z",
   "results": [
     {
       "id": "pretendard",
-      "status": "ok",
+      "status": "robots_disallowed",
       "change": "same"
     },
     {
@@ -13,13 +13,13 @@
     },
     {
       "id": "wanted-sans",
-      "status": "ok",
-      "change": "same"
+      "status": "thin_page",
+      "change": "CHANGED"
     },
     {
       "id": "spoqa-han-sans-neo",
-      "status": "ok",
-      "change": "same"
+      "status": "thin_page",
+      "change": "CHANGED"
     },
     {
       "id": "nanum",

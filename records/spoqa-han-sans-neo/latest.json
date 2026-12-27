@@ -1,9 +1,9 @@
 {
-  "checked_at": "2026-10-20T19:22:10Z",
+  "checked_at": "2026-12-27T10:29:48Z",
   "url": "https://raw.githubusercontent.com/spoqa/spoqa-han-sans/main/LICENSE",
-  "status": "ok",
+  "status": "thin_page",
   "method": "browser",
-  "sha256": "6793f3bb803341835e0b16d1a77acd1137a523f8ca462b7fd459842644a807a8",
-  "text_length": 4544,
+  "sha256": "9c78d95509bdc9161d87dd3760f5a3e19b0ad0d3b9cb032d6fbb6e781d79323b",
+  "text_length": 148,
   "wayback": "requested"
 }
