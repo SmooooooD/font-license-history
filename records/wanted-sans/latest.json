@@ -1,9 +1,9 @@
 {
-  "checked_at": "2026-12-27T10:29:48Z",
+  "checked_at": "2026-12-27T19:52:05Z",
   "url": "https://raw.githubusercontent.com/wanteddev/wanted-sans/main/OFL.txt",
-  "status": "thin_page",
+  "status": "ok",
   "method": "browser",
-  "sha256": "527ab277d2bdea92550f10f10022f5c361ac222ad1c69135ff215d24cff4813a",
-  "text_length": 148,
+  "sha256": "0df3e16c2712ab2176bdceafdab5d6e8bc93b3f91335a02eb2c4ba6bc46e184b",
+  "text_length": 4374,
   "wayback": "requested"
 }

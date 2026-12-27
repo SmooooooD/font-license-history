@@ -1,9 +1,9 @@
 {
-  "checked_at": "2026-12-27T10:29:48Z",
+  "checked_at": "2026-12-27T19:52:05Z",
   "results": [
     {
       "id": "pretendard",
-      "status": "robots_disallowed",
+      "status": "ok",
       "change": "same"
     },
     {
@@ -13,12 +13,12 @@
     },
     {
       "id": "wanted-sans",
-      "status": "thin_page",
+      "status": "ok",
       "change": "CHANGED"
     },
     {
       "id": "spoqa-han-sans-neo",
-      "status": "thin_page",
+      "status": "ok",
       "change": "CHANGED"
     },
     {
@@ -29,7 +29,7 @@
     {
       "id": "gmarket-sans",
       "status": "ok",
-      "change": "CHANGED"
+      "change": "same"
     },
     {
       "id": "cafe24",
