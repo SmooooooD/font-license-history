@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-27T19:52:05Z",
+  "checked_at": "2026-12-28T11:50:59Z",
   "results": [
     {
       "id": "pretendard",
@@ -14,12 +14,12 @@
     {
       "id": "wanted-sans",
       "status": "ok",
-      "change": "CHANGED"
+      "change": "same"
     },
     {
       "id": "spoqa-han-sans-neo",
       "status": "ok",
-      "change": "CHANGED"
+      "change": "same"
     },
     {
       "id": "nanum",
